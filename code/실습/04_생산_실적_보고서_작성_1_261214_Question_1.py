@@ -24,21 +24,19 @@ line = "-".join(raw.split("|")[0].split()).upper()
 taget = float(raw.split("|")[1].strip().replace("kg", "").replace(",", ""))
 real = float(raw.split("|")[2].strip().replace("kg", "").replace(",", ""))
 
-print(
-    f"==============================\n"
-    f"       생산 실적 보고서\n"
-    f"==============================\n"
-    f"파일명: {filename}\n"
-    f"파일명 적합 여부: {filename_check}\n"
-    f"------------------------------\n"
-    f"생산 라인: {line}\n"
-    f"목표 생산량: {taget:.1f}kg\n"
-    f"실제 생산량: {real:.1f}kg\n"
-    f"생산량 차이: {(real - taget):.1f}kg\n"
-    f"목표 달성률: {(real / taget * 100):.2f}%\n"
-    f"목표 달성 여부: {real >= taget}\n"
-    f"=============================="
-)
+print(f"""==============================\n
+           생산 실적 보고서\n
+    ==============================
+    파일명: {filename}\n
+    파일명 적합 여부: {filename_check}\n
+    ------------------------------\n
+    생산 라인: {line}\n
+    목표 생산량: {taget:.1f}kg\n
+    실제 생산량: {real:.1f}kg\n
+    생산량 차이: {(real - taget):.1f}kg\n
+    목표 달성률: {(real / taget * 100):.2f}%\n
+    목표 달성 여부: {real >= taget}\n
+    ==============================""")
 
 
 """
