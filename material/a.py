@@ -1,1 +1,9 @@
-print("name")
+# print("name")
+
+import sys
+
+print(sys.executable)
+
+import numpy as np
+
+print(np.__version__)
